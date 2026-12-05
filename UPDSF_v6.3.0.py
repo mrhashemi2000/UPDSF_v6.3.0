@@ -13,19 +13,7 @@ This work is licensed under a Creative Commons Attribution-NonCommercial-NoDeriv
 
 ORCID: 0009-0002-0645-5180
 
-https://doi.org/10.26434/chemrxiv.15011902/v1
-
-https://doi.org/10.5281/zenodo.23656782
-
-https://doi.org/10.5281/zenodo.23655168
-
-https://doi.org/10.5281/zenodo.23788249
-
-https://doi.org/10.5281/zenodo.23788480
-
-https://doi.org/10.5281/zenodo.23876507
-
-https://doi.org/10.5281/zenodo.23876308
+https://doi.org/10.5281/zenodo.24855804
 
 
 CHANGELOG v6.2.3 -> v6.3.0
