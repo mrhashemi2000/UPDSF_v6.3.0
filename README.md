@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24855804-blue)](https://doi.org/10.5281/zenodo.24855804) [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
 # UPDSF v6.3.0 — UNIFIED PREBIOTIC DNA SELECTION FRAMEWORK
 
 **Chemical Filtering and Thymine-over-Uracil Enrichment Model**
