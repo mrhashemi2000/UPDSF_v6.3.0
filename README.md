@@ -70,16 +70,14 @@ mass-balance audit fields.
 
 - `UPDSF_v6.3.0.py` — the simulator (single-file, standard library only)
 - `results/` — analysis JSON and summary CSVs from the simulation campaign
-- `manuscript/` — article, Supplementary Information, cover letter, figures *(to be added)*
+
 
 ## Citation
 
-Hashemi, S.M.R. Chemical Filtering and Thymine-over-Uracil Enrichment in Dark
-Hydrothermal-Vent Conditions: A Mass-Consistent Stochastic Model with Explicit Decomposition
-of Selection. Preprint archived on ChemRxiv; simulation outputs archived on Zenodo
-(see manuscript *Data availability*).
+Reza Hashemi. (2026). mrhashemi2000/UPDSF_v6.3.0: Initial release [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24855804
 
 ## License
 
-© 2026 Seyed Mohammad Reza Hashemi. All rights reserved.
-*(Add an open license — e.g. MIT for code, CC-BY 4.0 for data — if you want others to reuse it.)*
+Copyright ©️ 2026 Seyed Mohammad Reza Hashemi
+
+This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
