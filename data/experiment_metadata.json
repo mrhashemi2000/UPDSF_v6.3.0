@@ -1,0 +1,26 @@
+{
+  "model_version": "UPDSF_v6.3.0",
+  "experiment": "internal_T_U_selection_mechanisms",
+  "feed_ratio_policy": "unchanged configured U/T influx in every scenario",
+  "mechanisms": {
+    "lipid_T_entry_multiplier": "multiplies native T lipid partition coefficient only",
+    "T_hydrolysis_multiplier": "multiplies native T hydrolysis rate in free/clay/lipid DNA states",
+    "T_incorporation_multiplier": "multiplies T monomer incorporation-choice weight"
+  },
+  "interpretation": "Multipliers are imposed sensitivity parameters, not established experimental constants or proof of a natural mechanism.",
+  "settings": {
+    "model": "UPDSF_v6.3.0.py",
+    "outdir": "UPDSF_internal_selection_results",
+    "replicates": 10,
+    "hours": 120.0,
+    "temperature": 90.0,
+    "ph": 11.0,
+    "photon_flux": 0.0,
+    "polymer_length": 100,
+    "dt": 60.0,
+    "record_interval": 300.0,
+    "seed_start": 1000
+  },
+  "scenario_count": 18,
+  "replicates_per_scenario": 10
+}
