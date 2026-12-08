@@ -13,6 +13,8 @@ This work is licensed under a Creative Commons Attribution-NonCommercial-NoDeriv
 
 ORCID: 0009-0002-0645-5180
 
+https://doi.org/10.26434/chemrxiv.15013509/v1
+
 https://doi.org/10.5281/zenodo.24857915
 
 https://doi.org/10.5281/zenodo.24855804
