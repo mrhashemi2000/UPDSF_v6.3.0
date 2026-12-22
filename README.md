@@ -80,6 +80,8 @@ mass-balance audit fields.
 
 Reza Hashemi. (2026). mrhashemi2000/UPDSF_v6.3.0: Initial release [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24855804
 
+Chemical Filtering and Thymine (deoxyribose based) nucleotides-over-Uracil (ribose-based) nucleotides Enrichment in Dark Hydrothermal-Vent Conditions: A Mass-Consistent Stochastic Model with Explicit Decomposition of Selection. 10.26434/chemrxiv.15013509/v1
+
 ## License
 
 Copyright ©️ 2026 Seyed Mohammad Reza Hashemi
