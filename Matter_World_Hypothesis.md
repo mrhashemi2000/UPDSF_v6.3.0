@@ -276,6 +276,40 @@ In complex extraterrestrial organic matrices, low molecular concentrations, over
 
 This distinction is particularly important for the Matter World Hypothesis.
 
+## Previous Publications by the Author: Development of the Matter World Hypothesis
+
+Hashemi, R. (2025). *The Matter World Hypothesis: Chemical Darwinism, Computational Simulation, Origin of Life I–VII*. Zenodo. https://doi.org/10.5281/zenodo.17650234
+
+Hashemi, R. (2025). *Matter World Hypothesis: Deoxyribose–Uracil–Thymine — One Hypothesis, Two Discoveries, Origin of Life VII*. Zenodo. https://doi.org/10.5281/zenodo.17280179
+
+Hashemi, R. (2025). *Matter World Hypothesis: Computational Simulation, Origin of Life I–VI*. Zenodo. https://doi.org/10.5281/zenodo.17049515
+
+Hashemi, R. (2025). *Matter World Hypothesis: Origin of Life VI — RNA World Hypothesis and 1989 Nobel Prize in Chemistry*. Zenodo. https://doi.org/10.5281/zenodo.16951113
+
+Hashemi, R. (2025). *NASA's RNA World Experiments and the Matter World Hypothesis: A Comprehensive Critique*. Zenodo. https://doi.org/10.5281/zenodo.16731286
+
+Hashemi, R. (2025). *Matter World Hypothesis: Origin of Life I–IV — From Matter to Life: Challenging the RNA World Hypothesis*. Zenodo. https://doi.org/10.5281/zenodo.15536723
+
+Hashemi, R. (2025). *The Matter World Hypothesis: Origin of Life IV*. Zenodo. https://doi.org/10.5281/zenodo.15478747
+
+Hashemi, R. (2025). *The Matter World Hypothesis: Origin of Life III*. Zenodo. https://doi.org/10.5281/zenodo.15437057
+
+Hashemi, R. (2025). *Matter World Hypothesis: Origin of Life II*. Zenodo. https://doi.org/10.5281/zenodo.15290482
+
+Hashemi, R. (2025). *The Matter World Hypothesis: Origin of Life*. Zenodo. https://doi.org/10.5281/zenodo.15243999
+
+### Historical and Theoretical Context
+
+The present research note forms part of a broader research programme developed by Seyed Mohammad Reza Hashemi during 2025 under the Matter World Hypothesis (MWH).
+
+The framework was developed through a series of publications addressing the transition from non-living matter to biological systems, the limitations of existing RNA World explanations, the possibility of prebiotic chemical selection and the application of computational simulations to chemical evolution.
+
+Subsequent publications developed the relationship between uracil-, thymine-, ribose- and deoxyribose-related chemical systems and explored the concept of Chemical Darwinism as a physicochemical process preceding biological natural selection.
+
+The present investigation extends this research programme by considering independent discoveries in extraterrestrial materials, particularly the identification of canonical nucleobases in Ryugu and phosphorus-containing compounds in Bennu.
+
+These discoveries provide additional empirical context for investigating the chemical diversity, environmental dependence and possible selection of molecular components relevant to prebiotic evolution.
+
 ## **7. Connection with the UPDSF v6.3.0 Computational Model**
 
 The research note can also be considered alongside the author's computational work:
