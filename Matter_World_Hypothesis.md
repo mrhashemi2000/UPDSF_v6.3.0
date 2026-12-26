@@ -268,6 +268,14 @@ This distinction is important because:
   
 #### This also introduces an important methodological principle for UPDSF: its conclusions must be understood relative to the chemical species and reaction pathways represented in the model.
 
+### Analytical sensitivity and discrimination of structurally related sugars
+
+An additional analytical limitation concerns the identification of ribose and 2-deoxyribose in extraterrestrial samples. These sugars have closely related molecular structures and may exhibit similar chromatographic behaviour under certain HPLC conditions. Their reliable identification therefore requires appropriately optimized separation methods and suitable detection techniques.
+
+In complex extraterrestrial organic matrices, low molecular concentrations, overlapping chromatographic signals, matrix interference and detection limits may complicate their identification and quantification.
+
+This distinction is particularly important for the Matter World Hypothesis.
+
 ## **7. Connection with the UPDSF v6.3.0 Computational Model**
 
 The research note can also be considered alongside the author's computational work:
