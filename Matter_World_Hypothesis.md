@@ -310,6 +310,22 @@ The present investigation extends this research programme by considering indepen
 
 These discoveries provide additional empirical context for investigating the chemical diversity, environmental dependence and possible selection of molecular components relevant to prebiotic evolution.
 
+### Historical Development and Early Scientific Outreach (2025)
+
+The Matter World Hypothesis was developed through a series of research publications during 2025 addressing prebiotic chemical evolution, the possible interactions among RNA, DNA, peptides, lipids and stabilizing molecules, and the role of physicochemical processes in the transition from non-living matter to biological systems.
+
+The initial four volumes of the research programme were published between April and May 2025. These publications developed the theoretical framework, introduced the RDPLE⁺ model and explored its implications through computational simulations.
+
+On 6 June 2025, the author, Seyed Mohammad Reza Hashemi, submitted a research and collaboration proposal to the Japan Aerospace Exploration Agency (JAXA), addressed to its Institute of Space and Astronautical Science (ISAS).
+
+The correspondence introduced the Matter World Hypothesis and proposed potential research collaboration involving computational modelling, experimental investigation of prebiotic chemistry, astrobiology and mission-related research.
+
+This early scientific outreach preceded the subsequent 2026 reports concerning the detection of canonical nucleobases in asteroid Ryugu and polyphosphates in asteroid Bennu.
+
+The historical sequence is relevant because it documents that the MWH research programme and its proposed applications to astrobiology were already being developed before these later extraterrestrial chemical findings became available.
+
+The correspondence is presented here as documentation of the author's research outreach and proposed collaboration. It should not be interpreted as evidence of institutional endorsement or scientific validation by JAXA or ISAS.
+
 ## **7. Connection with the UPDSF v6.3.0 Computational Model**
 
 The research note can also be considered alongside the author's computational work:
