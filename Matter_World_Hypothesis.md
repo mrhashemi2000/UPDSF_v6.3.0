@@ -199,7 +199,32 @@ This question is particularly relevant to the distinction between chemical selec
 
 Chemical selection can occur through differences in molecular stability, reaction rates, solubility, adsorption, environmental transport and incorporation into molecular structures. Such processes do not require genes, reproduction or biological inheritance.
 
-The extraterrestrial discoveries do not prove the Matter World Hypothesis. However, they provide relevant chemical context for testing hypotheses about the availability, persistence and possible interactions of prebiotic molecular components.
+The extraterrestrial discoveries do not prove the Matter World Hypothesis directly. However, they provide relevant chemical context for testing hypotheses about the availability, persistence and possible interactions of prebiotic molecular components.Two features are directly relevant to MWH. First, the canonical bases are co-present as a system in an abiotic sample, which supports the relational premise that prebiotic chemistry generates multi-component inventories rather than isolated products. Second, the methylated-pyrimidine outcome is not fixed: 6-methyluracil was comparable to thymine in Ryugu, and uracil dominated in Orgueil and Bennu, whereas Murchison is purine-rich. The uracil/thymine relationship is therefore environment-dependent, which is consistent with MWH's claim that differential persistence is conditional on specified conditions rather than universal. The source manuscript's simulation results explore one regime (thymine-favouring hydrolysis and filtering) within this broader space; they should not be read as a general prediction that thymine dominates in all prebiotic environments.
+Why this matters for MWH — and where the limit is
+What it genuinely supports:
+1.The relational premise. Prebiotic chemistry produces a multi-component system of canonical bases, not isolated products. This is the starting point MWH needs, and it is now directly demonstrated in pristine asteroid material.
+2.Environment-dependent filtering. The Pu/Py ratio varies systematically with parent-body chemistry (ammonia), with R² = 0.89. This is exactly the "physicochemical filtering" principle: relative abundance is shaped by local conditions, not a universal rule.
+3.The uracil/thymine relationship is not fixed. 6-methyluracil comparable to thymine on Ryugu; uracil dominant in Orgueil and Bennu; purine-rich Murchison. This directly undercuts any unconditional "thymine dominates" claim — which is why your Insertion 2's correction is essential.
+
+#### Why this matters for MWH — and where the limit is?
+
+What it genuinely supports:
+
+1.The relational premise. Prebiotic chemistry produces a multi-component system of canonical bases, not isolated products. This is the starting point MWH needs, and it is now directly demonstrated in pristine asteroid material.
+2.Environment-dependent filtering. The Pu/Py ratio varies systematically with parent-body chemistry (ammonia), with R² = 0.89. This is exactly the "physicochemical filtering" principle: relative abundance is shaped by local conditions, not a universal rule.
+3.The uracil/thymine relationship is not fixed. 6-methyluracil comparable to thymine on Ryugu; uracil dominant in Orgueil and Bennu; purine-rich Murchison. This directly undercuts any unconditional "thymine dominates" claim — which is why your Insertion 2's correction is essential.
+
+What it does not establish:
+
+·It does not test the RDPLE⁺ mechanism, protocell formation, or the emergence of heredity.
+
+·It does not show that any of these bases were incorporated into polymers, nucleosides, or nucleotides.
+
+·It does not show that MWH's specific mechanistic proposals are correct — only that two of its broad framing principles are consistent with independent data.
+
+·The R² = 0.89 correlation is Koga et al.'s result, not a prediction of the model. 
+
+#### It is independent empirical support for two of MWH's framing principles, and an out-of-sample validation target for the model. 
 
 ## **7. Connection with the UPDSF v6.3.0 Computational Model**
 
