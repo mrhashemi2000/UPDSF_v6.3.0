@@ -20,6 +20,7 @@ Recent analyses of samples returned from the carbonaceous asteroids (162173) Ryu
 These findings are significant because nucleobases and phosphorus-containing compounds are important components of modern biological chemistry. Together with continuing investigations of extraterrestrial organic matter and sugars, the results support the possibility that some molecular ingredients relevant to the origin of life were available beyond Earth before the emergence of terrestrial biology.
 
 This note examines the significance of the Ryugu and Bennu findings in the context of prebiotic chemical evolution and the Matter World Hypothesis. It distinguishes direct observations from broader interpretations and emphasizes that the detection of individual molecular building blocks does not, by itself, demonstrate the formation of complete nucleotides, functional genetic polymers or living systems.
+#### Independent empirical evidence consistent with two foundational principles of MWH, and as opportunities for testing its more specific mechanistic predictions.
 
 **Keywords:** Ryugu; Bennu; nucleobases; adenine; guanine; cytosine; uracil; thymine; sugars; deoxyribose; polyphosphates; prebiotic chemistry; extraterrestrial organic matter; origin of life; Matter World Hypothesis.
 
