@@ -218,10 +218,12 @@ What it genuinely supports:
 What it genuinely supports:
 
 1.The relational premise. Prebiotic chemistry produces a multi-component system of canonical bases, not isolated products. This is the starting point MWH needs, and it is now directly demonstrated in pristine asteroid material.
+
 2.Environment-dependent filtering. The Pu/Py ratio varies systematically with parent-body chemistry (ammonia), with R² = 0.89. This is exactly the "physicochemical filtering" principle: relative abundance is shaped by local conditions, not a universal rule.
+
 3.The uracil/thymine relationship is not fixed. 6-methyluracil comparable to thymine on Ryugu; uracil dominant in Orgueil and Bennu; purine-rich Murchison. This directly undercuts any unconditional "thymine dominates" claim — which is why your Insertion 2's correction is essential.
 
-What it does not establish:
+#### What it does not establish:
 
 ·It does not test the RDPLE⁺ mechanism, protocell formation, or the emergence of heredity.
 
@@ -234,6 +236,37 @@ What it does not establish:
 #### It is independent empirical support for two of MWH's framing principles, and an out-of-sample validation target for the model. 
 
 #### The MWH framework was publicly declared in April–June 2025 (Zenodo volumes I–IV, CC BY-NC-SA 4.0; communication to JAXA/ISAS, 6 June 2025), and its October 2025 formulation (Zenodo DOI 10.5281/zenodo.17049515) stated the heterogeneity and environment-dependent filtering principles discussed here. Koga et al. (Nature Astronomy, published online 16 March 2026) independently reported the co-presence of all five canonical nucleobases in Ryugu and their parent-body-dependent purine/pyrimidine ratios. 
+
+### Sampling Limitations and the Diversity of Extraterrestrial Matter
+
+An important consideration in interpreting the Ryugu and Bennu discoveries is that the returned samples represent only limited portions of two individual carbonaceous asteroids. They should not be regarded as complete representations of the chemical composition of these asteroids, much less of all extraterrestrial matter.
+
+Asteroids may exhibit substantial chemical and mineralogical heterogeneity due to differences in parent-body formation, aqueous alteration, thermal history, mineral composition, radiation exposure and subsequent geological processing. Consequently, different regions of the same asteroid may preserve different molecular inventories.
+
+Furthermore, the compounds identified in returned samples represent only those substances that were detectable under the analytical methods and experimental conditions employed. The absence of a reported compound does not necessarily establish its absence from the asteroid or its parent-body environment.
+
+Ryugu and Bennu therefore provide valuable but necessarily incomplete observational windows into extraterrestrial prebiotic chemistry. Other asteroids, comets, meteorites, planetary bodies and interstellar materials may contain additional organic and inorganic compounds, including molecular species that have not yet been identified.
+
+From the perspective of the Matter World Hypothesis, this limitation is particularly relevant. The known chemical inventory of extraterrestrial matter should be treated as an evolving observational record rather than a complete catalogue of the substances available in prebiotic environments.
+
+Accordingly, the discoveries reported from Ryugu and Bennu should be interpreted as evidence that certain biologically relevant molecular components occur in extraterrestrial materials, not as evidence that these compounds constitute the entire range of available prebiotic matter.
+
+Future sample-return missions, more comprehensive analytical investigations and comparative studies of extraterrestrial materials will be essential for expanding our understanding of the chemical diversity of the early Solar System.
+
+#### Why this matters for MWH
+There is a deeper theoretical implication here.
+
+The framework investigates chemical selection from a broader material inventory. Therefore, the compounds currently identified by scientists should not automatically be treated as the complete initial chemical inventory available for prebiotic evolution.
+
+#### The observed extraterrestrial chemical inventory is not necessarily identical to the actual extraterrestrial chemical inventory.
+
+This distinction is important because:
+- Undetected compounds may exist.
+- Unsampled environments may contain different molecular species.
+- Chemical diversity may be greater than current analytical records indicate.
+- Environmental filtering may operate on molecular species that have not yet been discovered.
+  
+#### This also introduces an important methodological principle for UPDSF: its conclusions must be understood relative to the chemical species and reaction pathways represented in the model.
 
 ## **7. Connection with the UPDSF v6.3.0 Computational Model**
 
