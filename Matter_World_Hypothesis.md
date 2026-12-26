@@ -232,6 +232,8 @@ What it does not establish:
 
 #### It is independent empirical support for two of MWH's framing principles, and an out-of-sample validation target for the model. 
 
+#### The MWH framework was publicly declared in April–June 2025 (Zenodo volumes I–IV, CC BY-NC-SA 4.0; communication to JAXA/ISAS, 6 June 2025), and its October 2025 formulation (Zenodo DOI 10.5281/zenodo.17049515) stated the heterogeneity and environment-dependent filtering principles discussed here. Koga et al. (Nature Astronomy, published online 16 March 2026) independently reported the co-presence of all five canonical nucleobases in Ryugu and their parent-body-dependent purine/pyrimidine ratios. 
+
 ## **7. Connection with the UPDSF v6.3.0 Computational Model**
 
 The research note can also be considered alongside the author's computational work:
