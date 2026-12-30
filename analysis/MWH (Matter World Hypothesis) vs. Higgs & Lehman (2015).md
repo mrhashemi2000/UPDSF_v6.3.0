@@ -71,4 +71,4 @@ Higgs & Lehman treat RNA replication as the **starting point** of the living sys
 
 The 2015 review is the classic statement of the RNA World paradigm; the 2026 MWH is the first major framework that explicitly adds the **physicochemical filtering stage** and treats it as a testable, independent process. Both papers are fully compatible and complementary.
 
-If you would like me to continue with other specific RNA World papers (Powner 2009, Xu 2020, etc.) or with a PDF-based comparison of the full Higgs & Lehman text, just say the word.
+
