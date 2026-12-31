@@ -1,3 +1,11 @@
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.25716504-blue)](https://doi.org/10.5281/zenodo.25716504) [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+[![DOI](https://img.shields.io/badge/DOI-10.26434/chemrxiv.15013509/v1-green)](https://doi.org/10.26434/chemrxiv.15013509/v1) [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24857915-blue)](https://doi.org/10.5281/zenodo.24857915) [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24855804-blue)](https://doi.org/10.5281/zenodo.24855804) [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
 **How John D. Sutherland’s 2009 Prebiotic Pathway Fits into Specific MWH Predictions**
 
 The 2009 Sutherland pathway (Powner, Gerland & Sutherland, *Nature* 459:239–242) is an **excellent real-world example** of several core MWH predictions. It demonstrates that environmental filtering (temperature, pH, UV, phosphate concentration, and evaporative cycling) can generate activated nucleotide precursors under plausible prebiotic conditions — exactly as Principle 2 and Principle 1 of MWH require. Below is a precise mapping to each relevant prediction.
